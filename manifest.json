@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GoToResolver",
+  "version": "0.1.4",
+  "description":"An extension that extracts article information from a Web site and inserts a button to access the library's link resolver.",
+  "permissions": ["storage"],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

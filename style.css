@@ -1,0 +1,30 @@
+.goto-resolver-btn {
+    /* 画面の右下に固定（Unpaywallの少し下を想定） */
+    position: fixed !important;
+    bottom: 30px !important;
+    right: 20px !important;
+    
+    /* 最前面に表示（Unpaywallを邪魔しない高めの数値） */
+    z-index: 2147483640 !important;
+    
+    /* ボタンのデザイン */
+    background-color: #007bff !important; /* 鮮やかなブルー */
+    color: white !important;
+    text-decoration: none !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: bold !important;
+    padding: 10px 18px !important;
+    border-radius: 24px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2) !important;
+    
+    /* マウスを乗せたときのスムーズなアニメーション */
+    cursor: pointer !important;
+    transition: transform 0.2s ease, background-color 0.2s ease !important;
+}
+
+/* マウスホバー時のエフェクト（少し大きく、少し暗い青に） */
+.goto-resolver-btn:hover {
+    transform: scale(1.05) !important;
+    background-color: #0056b3 !important;
+}
