@@ -1,7 +1,5 @@
 # GoToResolver
 
-# GoToResolver
-
 A lightweight, privacy-focused Chrome Extension that automatically detects journal metadata (DOI, Title, ISSN, etc.) and injects a button linking directly to your institution's OpenURL link resolver.
 
 論文サイトから大学図書館のリンクリゾルバ（OpenURL）へ直接ジャンプするための、軽量でプライバシーに配慮したChrome拡張機能です。
