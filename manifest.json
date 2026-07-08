@@ -4,6 +4,9 @@
   "version": "0.1.5",
   "description":"An extension that extracts article information from a Web site and inserts a button to access the library's link resolver.",
   "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
   "options_ui": {
     "page": "options.html",
     "open_in_tab": false
