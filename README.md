@@ -44,8 +44,8 @@ On the option screen that appears after installation, enter the Base URL of the 
 
    コピーしたURLの `?` 以降のゴチャゴチャした文字列をすべて削除します。残った部分が、この拡張機能に設定する「ベースURL」です！
 
-   - If your organization's link resolver is EBSCO's Full Text Finder, enter https://resolver.ebscohost.com/openurl to complete the setup.  
-   もしあなたの所属機関のリンクリゾルバがEBSCOのFull Text Finderなら、https://resolver.ebscohost.com/openurl と入力することで設定は完了です。
+   - If your organization's link resolver is EBSCO's Full Text Finder, enter `https://resolver.ebscohost.com/openurl` to complete the setup.  
+   もしあなたの所属機関のリンクリゾルバがEBSCOのFull Text Finderなら、`https://resolver.ebscohost.com/openurl` と入力することで設定は完了です。
 
    - If your organization has Ex Libris, remove the `? `after `vid=`. If you remove the contents of `vid=`, it may not work correctly.  
    もしあなたの所属機関がEx Librisを導入しているなら、`vid=`の後ろの`?`以降を削除してください。`vid=`の内容を削除してしまうと、正常に動作しない可能性があります。
@@ -56,13 +56,13 @@ On the option screen that appears after installation, enter the Base URL of the 
 ## Privacy policy / プライバシーポリシー
 
 This extension does not collect, use, or share personally identifiable information.
-For more information, visit https://github.com/tshtkntsh/GoToResolver/blob/main/PRIVACY_POLICY.md.
+For more information, visit [PRIVACY_POLICY](https://github.com/tshtkntsh/GoToResolver/blob/main/PRIVACY_POLICY.md).
 
 この拡張機能では、個人を特定できる情報の収集・使用・共有はしません。
-詳細は、https://github.com/tshtkntsh/GoToResolver/blob/main/PRIVACY_POLICY.md（英語）をご覧ください。
+詳細は、[PRIVACY_POLICY](https://github.com/tshtkntsh/GoToResolver/blob/main/PRIVACY_POLICY.md)（英語）をご覧ください。
 
 ---
 
 ## License / ライセンス
 
-MIT License -- https://github.com/tshtkntsh/GoToResolver/blob/main/LICENSE
+MIT License -- [LICENSE](https://github.com/tshtkntsh/GoToResolver/blob/main/LICENSE)
