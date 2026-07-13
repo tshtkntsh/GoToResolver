@@ -12,7 +12,7 @@ You can install it from the Chrome Web Store.
 
 Chromeウェブストアからインストールできます。
 
-[URL未定]
+[pending]
 
 ---
 
