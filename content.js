@@ -73,6 +73,7 @@
         button.innerText = "Go to Resolver";
         button.href = targetUrl;
         button.target = "_blank";
+        button.rel= "noopener noreferrer";
         button.className = "goto-resolver-btn";
 
         document.body.appendChild(button);
