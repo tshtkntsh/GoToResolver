@@ -12,8 +12,6 @@ You can install it from the [Chrome Web Store](https://chromewebstore.google.com
 
 [Chromeウェブストア](https://chromewebstore.google.com/detail/gotoresolver/kjjaagcaefjlalaegaghoahhbcfoipmm)からインストールできます。
 
-[pending]
-
 ---
 
 ## Configuration / 設定方法
