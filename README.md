@@ -8,9 +8,9 @@ This is a Chrome extension that retrieves the metadata from the page showing the
 
 ## How to Install / インストール方法
 
-You can install it from the Chrome Web Store.
+You can install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/gotoresolver/kjjaagcaefjlalaegaghoahhbcfoipmm).
 
-Chromeウェブストアからインストールできます。
+[Chromeウェブストア](https://chromewebstore.google.com/detail/gotoresolver/kjjaagcaefjlalaegaghoahhbcfoipmm)からインストールできます。
 
 [pending]
 
