@@ -1,25 +1,30 @@
 # Privacy Policy for GoToResolver
 
-This Privacy Policy describes how **GoToResolver** (the "Extension") handles your data. We take your privacy very seriously and operate under a strict "No Data Collection" principle.
+This Privacy Policy describes how **GoToResolver** (the "Extension") handles data.
+
+## 1. Page Metadata and Link Resolver
+
+The Extension runs on web pages you visit and reads supported academic paper metadata from the page, such as the DOI, title, journal, author, date, and ISSNs. It uses this information to create a link to the link resolver URL you configured. The Extension does not itself store this paper metadata or browsing history.
+
+When you click the link, your browser opens the configured link resolver and sends the available paper metadata to it as URL query parameters. The resolver, any services it redirects you to, and your browser may handle or retain information according to their own policies and settings. The resolver may also receive information normally sent with a browser request, such as your IP address.
+
+The link is added to the visited page, so the page itself can read or modify the link and its URL.
+
+## 2. Settings Storage
+
+The Extension uses Chrome's `chrome.storage.sync` API to save the link resolver URL you enter. Chrome stores this setting in your browser profile and may synchronize it through Google across devices, depending on your Chrome settings. The Extension's developer does not have access to this synchronized data.
+
+## 3. Developer Data Collection
+
+The Extension does not send data to the developer and does not use external analytics or third-party tracking scripts. Apart from storing the resolver URL through Chrome and opening the configured resolver when you click the link, the Extension does not transmit data to external servers.
+
+## 4. Changes to This Privacy Policy
+
+Changes to this policy will be reflected in this file in the official repository.
+
+## 5. Contact
+
+If you have questions about this policy, please contact the developer through the GitHub Issues page of this repository.
 
 ---
-
-## 1. No Data Collection and Transmission
-The Extension runs entirely within your local browser environment. 
-- **We do not collect, store, or transmit any personal identification information (PII), browsing history, or metadata.**
-- **We do not use any external analytical tools or third-party tracking scripts.**
-- **No data is ever sent to external servers.**
-
-## 2. Local Storage Usage
-The Extension utilizes Chrome's local storage API (`chrome.storage.sync`) solely to save the "Base URL" of the link resolver that you manually input in the options page. 
-- This data is stored securely within your local Chrome profile.
-- If you sign in to multiple devices with the same Google account, Chrome may synchronize this specific setting across your devices via Google's secure infrastructure. We do not have access to this synchronized data.
-
-## 3. Changes to This Privacy Policy
-We may update this Privacy Policy from time to time. Any changes will be reflected by updating this file in the official repository.
-
-## 4. Contact
-If you have any questions about this Privacy Policy, please contact the developer through the GitHub Issues page of this repository.
-
----
-*Last updated: July 2026*
+*Last updated: December 2026*
